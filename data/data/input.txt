@@ -1,0 +1,4 @@
+Hello world this is a simple text file for hadoop mapreduce. Apache hadoop is a framework for distributed computing. Big data analytics requires powerful tools like hadoop. Amazing applications are built using hadoop ecosystem. Words starting with letter a are apple amazing and applications. Some words end with s like applications systems frameworks tools. Extraordinary implementations demonstrate sophisticated algorithms.
+
+This file contains various words of different lengths. Short words like cat dog and longer words like extraordinary. Hadoop processes large datasets efficiently across multiple nodes. The reducer aggregates results from mappers successfully. Testing wordcount variations with different filters applied. Supercalifragilisticexpialidocious is an extraordinarily long word. Simple straightforward implementations produce remarkable results.
+Accurate
